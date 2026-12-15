@@ -73,8 +73,22 @@ My research interests span **graph machine learning, LLM evaluation, and LLM pos
 - Hierarchical substructure composition with entropy regularization, feature-level attention, and kernel-level attention for end-to-end graph classification.
 </div></div>
 
-<!-- - [**AKBR: Learning Adaptive Kernel-based Representations for Graph Classification**](https://www.ijcai.org/proceedings/2025/301). Lu Bai, **Feifei Qian**, Lixin Cui, Ming Li, Hangyuan Du, Yue Wang, Edwin Hancock. **IJCAI 2025, Oral**. First student author.
-- [**Graph Kernel Neural Networks: A Preliminary Review**](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51780-y). Lu Bai, **Feifei Qian**, Ming Li, Lixin Cui, Edwin R. Hancock. **Frontiers of Computer Science**, published online in 2026. First student author. -->
+## Co-authored Papers
+
+- [**When Harnesses Lose the Signal: Causal Evaluation of Recovery in LLM Agents**](https://arxiv.org/abs/2610.00372)<br>
+  Shuyao Xiao, Shengling Wang, Xuan Chen, Ke Chao, Ming Cui, **Feifei Qian**, Chaoyang Mei, Fanlin Meng, Ziming Yu, Junxi Yin. *arXiv, 2026.*
+
+- [**Search Shapes Conclusions: Auditing Evidence Selection Bias in Deep Research Agents**](https://arxiv.org/abs/2609.39026)<br>
+  Shuyao Xiao, Shengling Wang, Xuan Chen, Ke Chao, Ming Cui, **Feifei Qian**, Chaoyang Mei, Fanlin Meng, Lulu Wang, Ziming Yu, Junxi Yin. *arXiv, 2026.*
+
+- [**When Errors Become Memories: Causal Pathway Tracing in Multi-Turn Memory-Augmented LLMs**](https://arxiv.org/abs/2608.30198)<br>
+  Shuyao Xiao, Shengling Wang, Xuan Chen, Ke Chao, Ming Cui, **Feifei Qian**, Fanlin Meng, Chaoyang Mei, Chaoyong Jiang, Qi Ouyang, Junxi Yin. *arXiv, 2026.*
+
+- [**Graph Kernel Neural Networks: A Preliminary Review**](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51780-y)<br>
+  Lu Bai, **Feifei Qian**, Ming Li, Lixin Cui, Edwin R. Hancock. *Frontiers of Computer Science, online 2026.* First student author.
+
+- [**AKBR: Learning Adaptive Kernel-based Representations for Graph Classification**](https://www.ijcai.org/proceedings/2025/301)<br>
+  Lu Bai, **Feifei Qian**, Lixin Cui, Ming Li, Hangyuan Du, Yue Wang, Edwin Hancock. *IJCAI 2025, Oral.* First student author.
 
 <!-- ## Under Review
 
