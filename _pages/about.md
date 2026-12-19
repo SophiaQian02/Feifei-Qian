@@ -85,10 +85,10 @@ My research interests span **graph machine learning, LLM evaluation, and LLM pos
   Shuyao Xiao, Shengling Wang, Xuan Chen, Ke Chao, Ming Cui, **Feifei Qian**, Fanlin Meng, Chaoyang Mei, Chaoyong Jiang, Qi Ouyang, Junxi Yin. *arXiv, 2026.*
 
 - [**Graph Kernel Neural Networks: A Preliminary Review**](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51780-y)<br>
-  Lu Bai, **Feifei Qian**, Ming Li, Lixin Cui, Edwin R. Hancock. *Frontiers of Computer Science, online 2026.* First student author.
+  Lu Bai, **Feifei Qian**, Ming Li, Lixin Cui, Edwin R. Hancock. *Frontiers of Computer Science, online 2026.*
 
 - [**AKBR: Learning Adaptive Kernel-based Representations for Graph Classification**](https://www.ijcai.org/proceedings/2025/301)<br>
-  Lu Bai, **Feifei Qian**, Lixin Cui, Ming Li, Hangyuan Du, Yue Wang, Edwin Hancock. *IJCAI 2025, Oral.* First student author.
+  Lu Bai, **Feifei Qian**, Lixin Cui, Ming Li, Hangyuan Du, Yue Wang, Edwin Hancock. *IJCAI 2025, Oral.*
 
 <!-- ## Under Review
 
