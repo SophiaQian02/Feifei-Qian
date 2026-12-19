@@ -82,7 +82,7 @@ My research interests span **graph machine learning, LLM evaluation, and LLM pos
   Shuyao Xiao, Shengling Wang, Xuan Chen, Ke Chao, Ming Cui, **Feifei Qian**, Chaoyang Mei, Fanlin Meng, Lulu Wang, Ziming Yu, Junxi Yin. *arXiv, 2026.*
 
 - [**When Errors Become Memories: Causal Pathway Tracing in Multi-Turn Memory-Augmented LLMs**](https://arxiv.org/abs/2608.30198)<br>
-  Shuyao Xiao, Shengling Wang, Xuan Chen, Ke Chao, Ming Cui, **Feifei Qian**, Fanlin Meng, Chaoyang Mei, Chaoyong Jiang, Qi Ouyang, Junxi Yin. *arXiv, 2026.*
+  Shuyao Xiao, Shengling Wang, Xuan Chen, Ke Chao, Ming Cui, **Feifei Qian**, Fanlin Meng, Chaoyang Mei, Chaoyong Jiang, Qi Ouyang, Junxi Yin. *ICLR 2027.*
 
 - [**Graph Kernel Neural Networks: A Preliminary Review**](https://journal.hep.com.cn/fcs/EN/10.1007/s11704-026-51780-y)<br>
   Lu Bai, **Feifei Qian**, Ming Li, Lixin Cui, Edwin R. Hancock. *Frontiers of Computer Science, online 2026.*
